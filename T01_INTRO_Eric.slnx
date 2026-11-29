@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Reto 1. Mi primer hilo/Reto 1. Mi primer hilo.csproj" />
+  <Project Path="Reto 2. Condición de carrera/Reto 2. Condición de carrera.csproj" />
+  <Project Path="Reto 3. Tareas y tiempo/Reto 3. Tareas y tiempo.csproj" />
+  <Project Path="Reto 4. Lanzar un proceso/Reto 4. Lanzar un proceso.csproj" />
+</Solution>
